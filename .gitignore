@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+# Local env
+.env
+# Database and generated files
+users.json
+files.json
+logs.json
+# OS
+.DS_Store
+Thumbs.db
+# Editor
+.vscode/
+.idea/
